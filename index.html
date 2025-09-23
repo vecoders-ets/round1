@@ -149,7 +149,7 @@
 </head>
 <body>
   <!-- same video path you used -->
-  <video class="bg-video" src="/Users/abishekr/Documents/WhatsApp Video 2025-09-17 at 19.24.19.mp4" autoplay muted loop playsinline></video>
+  <video class="bg-video" src="./vid/vid.mp4" autoplay muted loop playsinline></video>
   <div class="overlay"></div>
 
   <div class="page">
@@ -165,41 +165,53 @@
           <div style="display:flex;flex-direction:column">
             <label class="section-title">Select Team</label>
             <select id="teamSelect" aria-label="Select your team">
-              <!-- Groups of 5 shown grouped visually -->
+              <!-- Groups shown grouped visually -->
               <optgroup label="">
                 <option value="ve001">ve001</option>
                 <option value="ve002">ve002</option>
                 <option value="ve003">ve003</option>
                 <option value="ve004">ve004</option>
                 <option value="ve005">ve005</option>
-              </optgroup>
-              <optgroup label="">
                 <option value="ve006">ve006</option>
                 <option value="ve007">ve007</option>
                 <option value="ve008">ve008</option>
-                <option value="ve009">ve009</option>
-                <option value="ve010">ve010</option>
               </optgroup>
               <optgroup label="">
+                <option value="ve009">ve009</option>
+                <option value="ve010">ve010</option>
                 <option value="ve011">ve011</option>
                 <option value="ve012">ve012</option>
                 <option value="ve013">ve013</option>
                 <option value="ve014">ve014</option>
                 <option value="ve015">ve015</option>
+                <option value="ve016">ve016</option>
               </optgroup>
               <optgroup label="">
-                <option value="ve016">ve016</option>
                 <option value="ve017">ve017</option>
                 <option value="ve018">ve018</option>
                 <option value="ve019">ve019</option>
                 <option value="ve020">ve020</option>
-              </optgroup>
-              <optgroup label="">
                 <option value="ve021">ve021</option>
                 <option value="ve022">ve022</option>
                 <option value="ve023">ve023</option>
                 <option value="ve024">ve024</option>
+              </optgroup>
+              <optgroup label="">
                 <option value="ve025">ve025</option>
+                <option value="ve026">ve026</option>
+                <option value="ve027">ve027</option>
+                <option value="ve028">ve028</option>
+                <option value="ve029">ve029</option>
+                <option value="ve030">ve030</option>
+              </optgroup>
+              <optgroup label="">
+                <option value="ve031">ve031</option>
+                <option value="ve032">ve032</option>
+                <option value="ve033">ve033</option>
+                <option value="ve034">ve034</option>
+                <option value="ve035">ve035</option>
+                <option value="ve036">ve036</option>
+                <option value="ve037">ve037</option>
               </optgroup>
             </select>
             <div class="muted">I ENJOY WARS & BLOODS. THIS IS OUR WORLD.  - <strong>Amirdesh</strong></div>
@@ -221,8 +233,8 @@
         <div class="grid" style="margin-top:16px;">
           <!-- Password Box -->
           <div class="card" id="passwordCard" style="padding:18px;">
-            <label class="section-title">Password Box</label>
-            <div style="font-size:0.92rem;color:rgba(0,255,0,0.9);margin-bottom:8px;">Enter your PASSWORD exactly (strict match, trimmed)</div>
+            <label class="section-title">STEP 1 : Password Box (DECODE FROM AUDIO)</label>
+            <div style="font-size:0.92rem;color:rgba(0,255,0,0.9);margin-bottom:8px;">Enter your PASSWORD exactly ONLY CAPITAL LETTERS (strict match, trimmed)</div>
             <input id="passwordInput" type="text" placeholder="Enter PASSWORD" autocomplete="off" />
             <div class="row" style="margin-top:10px;">
               <button id="checkPasswordBtn" class="btn">Check Password</button>
@@ -237,8 +249,8 @@
 
           <!-- Code Box -->
           <div class="card" id="codeCard" style="padding:18px;">
-            <label class="section-title">Code Box</label>
-            <div style="font-size:0.92rem;color:rgba(0,255,0,0.9);margin-bottom:8px;">Enter your CODE exactly (strict match, trimmed)</div>
+            <label class="section-title">STEP 2 : Code Box</label>
+            <div style="font-size:0.92rem;color:rgba(0,255,0,0.9);margin-bottom:8px;">Enter your CODE exactly ONLY CAPITAL LETTERS (strict match)</div>
             <input id="codeInput" type="text" placeholder="Enter CODE" autocomplete="off" />
             <div class="row" style="margin-top:10px;">
               <button id="checkCodeBtn" class="btn">Check Code</button>
@@ -260,13 +272,13 @@
   </div>
 
   <script>
-    // Group definitions (teams grouped by 5)
+    // Group definitions (teams grouped by new ranges)
     const groups = [
-      { id:1, teams: ['ve001','ve002','ve003','ve004','ve005'], password: 'TONY-6', code: 'IRONMAN' },
-      { id:2, teams: ['ve006','ve007','ve008','ve009','ve010'], password: 'STEVE-5', code: 'THE FIRST AVENGER' },
-      { id:3, teams: ['ve011','ve012','ve013','ve014','ve015'], password: 'THOR-7', code: 'GOD OF THUNDER' },
-      { id:4, teams: ['ve016','ve017','ve018','ve019','ve020'], password: 'BANNER-5', code: 'GREEN WALK' },
-      { id:5, teams: ['ve021','ve022','ve023','ve024','ve025'], password: 'NATASHA-6', code: 'THE BLACK WIDOW' }
+      { id:1, teams: ['ve001','ve002','ve003','ve004','ve005','ve006','ve007','ve008'], password: 'TONY-6', code: 'I AM IRON MAN' },
+      { id:2, teams: ['ve009','ve010','ve011','ve012','ve013','ve014','ve015','ve016'], password: 'STEVE-5', code: 'THE FIRST AVENGER' },
+      { id:3, teams: ['ve017','ve018','ve019','ve020','ve021','ve022','ve023','ve024'], password: 'THOR-7', code: 'GOD OF THUNDER' },
+      { id:4, teams: ['ve025','ve026','ve027','ve028','ve029','ve030'], password: 'BANNER-5', code: 'GREEN HULK' },
+      { id:5, teams: ['ve031','ve032','ve033','ve034','ve035','ve036','ve037'], password: 'NATASHA-6', code: 'THE BLACK WIDOW' }
     ];
 
     // Elements
@@ -373,10 +385,6 @@
     // Initialize messages
     passwordMsg.innerText = 'Waiting for input';
     codeMsg.innerText = 'Waiting for input';
-
-    // Prevent accidental paste of wrong formats? We allow paste but trim will remove spaces.
-    // IMPORTANT: Strict format rule — comparisons are case-sensitive. Users must enter the exact text shown in legend.
   </script>
 </body>
 </html>
-
